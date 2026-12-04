@@ -7,7 +7,7 @@ on:
       prompt:
         description: "Prompt to send to the model"
         required: true
-        default: "In two sentences, explain what a CI/CD pipeline is."
+        default: "i want to go to the car wash and was my car, it is 100 meters away should i walk or go by car"
       model:
         description: "Ollama model (small ones only, runner is CPU-only)"
         required: true
