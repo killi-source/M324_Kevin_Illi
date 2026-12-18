@@ -57,7 +57,7 @@ Verification:
 - Local script control flow: checked with a mock Docker command; pull requests only build, and pushes call login, push both tags and logout. A real local Docker build remains pending.
 - PR build without push: successful ([CI run](https://github.com/killi-source/M324_Kevin_Illi/actions/runs/50274750386)).
 - Failed test skips Docker job: verified by temporarily expecting 4 instead of 3 in the sum test. The quality gate failed and the Docker job was skipped ([CI run](https://github.com/killi-source/M324_Kevin_Illi/actions/runs/50274989654)).
-- The original unit test was restored; final CI verification is pending.
+- The original unit test was restored and both jobs passed again ([CI run](https://github.com/killi-source/M324_Kevin_Illi/actions/runs/50275181694)).
 - Successful main workflow URL: pending.
 - Docker Hub repository and tags: pending.
 
