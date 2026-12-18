@@ -1,0 +1,14 @@
+node_modules
+.git
+.github
+coverage
+*.test.js
+*.log
+.env
+.env.*
+.npmrc
+eslint.config.mjs
+.prettierrc
+.prettierignore
+compose.dev.yaml
+README.md

@@ -14,3 +14,10 @@ if (age < 18) {
 } else {
     console.log('Such a baby!')
 }
+
+if (process.env.NODE_ENV === 'development') {
+    console.log('Development environment started')
+    setInterval(() => {
+        console.log('Application is running')
+    }, 5000)
+}
