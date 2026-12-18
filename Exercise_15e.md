@@ -32,7 +32,7 @@ If an access token leaks, revoke it immediately, create a replacement, update th
 
 The repository is called m324-app. Create a Read & Write access token with an expiration date and configure DOCKERHUB_USERNAME as a repository variable and DOCKERHUB_TOKEN as a secret. Never commit the token.
 
-Docker Hub configuration: pending confirmation.
+Docker Hub configuration: repository variable and secret have not yet been configured.
 
 ## Task 3: Build and push in the workflow
 
@@ -54,10 +54,10 @@ bash scripts/docker-publish.sh
 ```
 
 Verification:
-- Local build-only test: pending.
-- PR build without push: pending.
-- Failed test skips Docker job: pending.
-- Fixed test and successful checks: pending.
+- Local script control flow: checked with a mock Docker command; pull requests only build, and pushes call login, push both tags and logout. A real local Docker build remains pending.
+- PR build without push: successful ([CI run](https://github.com/killi-source/M324_Kevin_Illi/actions/runs/50274750386)).
+- Failed test skips Docker job: verified by temporarily expecting 4 instead of 3 in the sum test. The quality gate failed and the Docker job was skipped ([CI run](https://github.com/killi-source/M324_Kevin_Illi/actions/runs/50274989654)).
+- The original unit test was restored; final CI verification is pending.
 - Successful main workflow URL: pending.
 - Docker Hub repository and tags: pending.
 
